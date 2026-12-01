@@ -1,8 +1,8 @@
 # Release Notes From Real Life
 
-[![Competition](https://img.shields.io/badge/make.fun-Release%20Notes%20From%20Real%20Life-blue)](https://make.fun/c/u-mgwals-release-notes-from-real-life-d5b2f040)
-[![Rank](https://img.shields.io/badge/rank-pending-lightgrey)](https://make.fun/c/u-mgwals-release-notes-from-real-life-d5b2f040)
-[![Reward](https://img.shields.io/badge/reward-%242-green)](https://make.fun/c/u-mgwals-release-notes-from-real-life-d5b2f040)
+[![make.fun](https://make.fun/badge/u-mgwals-release-notes-from-real-life-d5b2f040.svg)](https://make.fun/bounty/u-mgwals-release-notes-from-real-life-d5b2f040)
+[![rank](https://make.fun/badge/u-mgwals-release-notes-from-real-life-d5b2f040/bbulls013/u-mgwals-release-notes-from-real-life-d5b2f040/rank.svg)](https://make.fun/bounty/u-mgwals-release-notes-from-real-life-d5b2f040)
+[![reward](https://make.fun/badge/u-mgwals-release-notes-from-real-life-d5b2f040/bbulls013/u-mgwals-release-notes-from-real-life-d5b2f040/reward.svg)](https://make.fun/bounty/u-mgwals-release-notes-from-real-life-d5b2f040)
 
 A one-line changelog for the kitchen cupboard: the Tupperware lids that
 vanish in the wash, leaving eleven tubs, two lids and zero matches —
